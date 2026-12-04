@@ -1,6 +1,6 @@
 <h2 align="center">Kavish Kumar</h2>
 
-<h3 align="center">AI Engineer | LLM Agents, RAG &amp; Evals | Ex-AI/ML Intern Infosys Springboard | SDE Intern Nebula Knowlab</h3>
+<h3 align="center">AI Engineer | LLM Agents, RAG &amp; Evals | Ex-AI/ML Intern Infosys Springboard | SDE Intern Nebula KnowLab</h3>
 
 <p align="center">
 I build AI agents that are safe to give real permissions: the model plans, deterministic code checks every action, and every result is measured with evals.<br>
@@ -47,13 +47,13 @@ Final-year B.Tech AI &amp; Data Science · Open to <b>remote AI engineering inte
 <h3 align="center">Experience</h3>
 
 - **AI/ML Intern, Infosys Springboard** (Jun – Aug 2026, remote): malware classifiers on BODMAS (134K+ samples), 99% accuracy, 94% weighted accuracy across 8 families on a concept-drift split
-- **SDE Intern, Nebula Knowlab** (Sep – Oct 2026): adaptive learning platform with assessment-driven recommendations
+- **SDE Intern, Nebula KnowLab** (Sep 2026 – present): adaptive learning platform with assessment-driven recommendations
 
 <h3 align="center">Featured Projects</h3>
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Invoice-to-ERP Agent](https://github.com/kavish924/ERP_Agent) | Tool-calling agent for procure-to-pay; guardrails held against a real prompt-injection payload | Google ADK, Gemini, FastAPI, Next.js |
+| [Invoice-to-ERP Agent](https://github.com/kavish924/ERP_Agent) | Tool-calling agent for procure-to-pay; guardrails held against a live prompt-injection test | Google ADK, Gemini, FastAPI, Next.js |
 | [Hybrid RAG Engine](https://github.com/kavish924/rag-engine) | Dense + BM25 retrieval, reranking, citation verification, LLM-as-judge evals | Python, ChromaDB, Docker |
 | [LLM Semantic Cache](https://github.com/kavish924/llm-semantic-cache) | Serves cached answers for similar prompts to cut LLM cost and latency | RedisVL, FastAPI, Prometheus, Grafana |
 | [AI Data Science Agent](https://github.com/kavish924/ai-agent-for-data-science) | CSV in, cleaned data, charts and baseline models out; every step human-approved | FastAPI, Next.js, Gemini, scikit-learn |
